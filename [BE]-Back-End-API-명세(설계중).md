@@ -28,6 +28,7 @@
   - latitude : 위도(y좌표)
   - longitude : 경도(x좌표)
   - roomCount : 방의 갯수
+  - limitGuestCount : 최대 수용 가능 인원수
   - bedCount : 침대의 갯수
   - bathRoomCount : 욕실의 갯수
   - hasKitchen : 주방이 있는지 여부(boolean)
