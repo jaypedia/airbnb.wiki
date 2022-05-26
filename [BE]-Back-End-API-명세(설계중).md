@@ -18,6 +18,15 @@
   - infantCount : 영유아 수
 
 ### 1.2) 응답
+- accommodationCount : 조건에 부합하는 숙소의 갯수
+- accommodations : 조건에 부합하는 숙소들(List)
+  - accommodationId : 숙소의 식별자(id)
+  - name : 숙소명
+  - description : 숙소 설명
+  - location : 숙소의 위치
+    - locationName : 주소명
+    - latitude : 위도(y좌표)
+    - longitude : 경도(x좌표) 
 
 ## 2. 숙소 가격 통계
 ### 2.1) 요청
