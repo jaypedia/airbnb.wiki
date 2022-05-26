@@ -5,7 +5,17 @@
 
 ## 1. 좌표 기반 숙소 조회
 ### 1.1) 요청
-- `/api/accommodations`로 get 요청`
+- `/api/accommodations`로 get 요청
+- 쿼리 파라미터 필요
+  - minLatitude : 최소 위도(최상단 위도)
+  - maxLatitude : 최대 위도(최하단 위도)
+  - minLongitude : 최소 경도(좌측 경도)
+  - maxLongitude : 최대 경도(우측 경도)
+  - checkInDate : 체크인 날짜
+  - checkOutDate : 체크아웃 날짜
+  - adultCount : 성인 수
+  - kidCount : 어린이 수
+  - infantCount : 영유아 수
 
 ### 1.2) 응답
 
