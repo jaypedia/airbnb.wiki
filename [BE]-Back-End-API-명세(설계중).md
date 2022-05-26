@@ -21,7 +21,7 @@
 - accommodationCount : 조건에 부합하는 숙소의 갯수
 - accommodations : 조건에 부합하는 숙소들(List)
   - accommodationId : 숙소의 식별자(id)
-  - name : 숙소명
+  - accommodationName : 숙소명
   - description : 숙소 설명
   - imageUrl : 숙소 이미지 Url
   - locationName : 주소명
