@@ -6,14 +6,16 @@
 ## 1. 좌표 기반 숙소 조회
 ### 1.1) 요청
 - `/api/accommodations`로 get 요청
-- 쿼리 파라미터 필요
-  - minLatitude : 최소 위도(최상단 위도)
-  - maxLatitude : 최대 위도(최하단 위도)
-  - minLongitude : 최소 경도(좌측 경도)
-  - maxLongitude : 최대 경도(우측 경도)
-  - checkInDate : 체크인 날짜
-  - checkOutDate : 체크아웃 날짜
-  - adultCount : 성인 수
+- 요청 쿼리파라미터
+  - checkinDate : 체크인 날짜(yyyy-MM-dd 형식으로 보낼 것)
+  - checkoutDate: 체크아웃 날짜
+  - minPricePerDate : 최소 가격. (0 이상의 정수를 적도록 할 것)
+  - maxPricePerDate : 최대 가격.
+  - minLatitude : 최소 위도(실수)
+  - maxLatitude : 최대 위도
+  - minLongitude : 최소 경도(실수)
+  - maxLongitude : 최대 경도
+  - adultCount : 성인 수 (1 이상의 정수만 허용)
   - kidCount : 어린이 수
   - infantCount : 영유아 수
 
@@ -40,7 +42,8 @@
 
 ## 2. 숙소 가격 통계
 ### 2.1) 요청
-- `/api/accommodation-prices`로 get 요청
+- `/api/accommodations/prices`로 get 요청
+- 요청 쿼리 파라미터
 
 ### 2.2) 응답
 
