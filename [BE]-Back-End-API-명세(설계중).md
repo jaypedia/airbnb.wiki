@@ -1,11 +1,12 @@
 
 ## 배포 URL
+- [http://13.125.195.119](http://13.125.195.119)
 
 ---
 
 ## 1. 좌표 기반 숙소 조회
 ### 1.1) 요청
-- `/api/accommodations`로 get 요청
+- `http://13.125.195.119/api/accommodations`로 get 요청
 - 요청 쿼리파라미터
   - checkinDate : 체크인 날짜(yyyy-MM-dd 형식으로 보낼 것)
   - checkoutDate: 체크아웃 날짜
@@ -42,7 +43,7 @@
 
 ## 2. 숙소 가격 통계
 ### 2.1) 요청
-- `/api/accommodations/prices`로 get 요청
+- `http://13.125.195.119/api/accommodations/prices`로 get 요청
 - 요청 쿼리 파라미터
 
 ### 2.2) 응답
